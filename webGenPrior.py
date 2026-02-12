@@ -5,7 +5,7 @@ import sqlite3
 st.title("Gene Tool Debug")
 
 #db_file = "C:\\Users\\Ariadna\\source\\repos\\webGenPrior\\webGenPrior\\mainDB.db"
-db_file = "mainDb.db"
+db_file = "mainDB.db"
 
 st.write("Loading database...")
 
@@ -36,3 +36,4 @@ if len(mterm_df) > 0:
     st.write("Selected:", selected_phenotype)
 else:
     st.error("mterm table is empty")
+
